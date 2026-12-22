@@ -16,3 +16,5 @@ venv/
 temp/
 
 .DS_Store
+
+db.sqlite3
